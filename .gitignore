@@ -1,8 +1,6 @@
-# =============================================
-# Unity Official + Improved .gitignore (2026)
-# =============================================
+# Unity 2026 — Clean .gitignore
 
-# Главные папки Unity, которые НИКОГДА не коммитим
+# Основные папки, которые НЕ должны попадать в Git
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -13,60 +11,30 @@
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
 
-# Asset meta файлы — важная строка! Не игнорируем .meta, если сам ассет не игнорируется
+# Важно! Не игнорируем .meta файлы
 !/[Aa]ssets/**/*.meta
 
-# Пакетный менеджер
-/Packages/packages-lock.json
-/Packages/manifest.json.lock
+# Пакетный менеджер (только lock-файл)
+Packages/packages-lock.json
+Packages/manifest.json.lock
 
-# =============================================
-# IDE и редакторы
-# =============================================
-# Visual Studio
+# IDE и кэш
 .vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
 *.user
 *.suo
-*.userprefs
 
-# Rider / JetBrains
-.idea/
-[Aa]ssets/Plugins/Editor/JetBrains*
-
-# Visual Studio Code
-.vscode/
-
-# =============================================
-# ОС и системные файлы
-# =============================================
+# ОС и временные файлы
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-
-# =============================================
-# Логи, временные и большие файлы
-# =============================================
 *.log
-*.pid
-*.seed
-*.pid.lock
-*.prof
-*.unitypackage
 *.apk
 *.aab
-*.app
+*.unitypackage
 
-# Packed Addressables (очень тяжёлые)
+# Addressables (тяжёлые файлы)
 /[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
-
-# Temporary auto-generated Android Assets
-/[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
-
-# Crash reports
-sysinfo.txt
-crashlytics-build.properties
