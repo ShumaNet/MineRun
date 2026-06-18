@@ -1,0 +1,40 @@
+# Unity 2026 — Clean .gitignore
+
+# Основные папки, которые НЕ должны попадать в Git
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Важно! Не игнорируем .meta файлы
+!/[Aa]ssets/**/*.meta
+
+# Пакетный менеджер (только lock-файл)
+Packages/packages-lock.json
+Packages/manifest.json.lock
+
+# IDE и кэш
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+
+# ОС и временные файлы
+.DS_Store
+Thumbs.db
+*.log
+*.apk
+*.aab
+*.unitypackage
+
+# Addressables (тяжёлые файлы)
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa/*
